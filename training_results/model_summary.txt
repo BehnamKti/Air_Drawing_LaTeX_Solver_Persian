@@ -1,0 +1,47 @@
+Model: "sequential"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ conv2d (Conv2D)             (None, 32, 32, 32)        320       
+                                                                 
+ batch_normalization (Batch  (None, 32, 32, 32)        128       
+ Normalization)                                                  
+                                                                 
+ activation (Activation)     (None, 32, 32, 32)        0         
+                                                                 
+ max_pooling2d (MaxPooling2  (None, 16, 16, 32)        0         
+ D)                                                              
+                                                                 
+ conv2d_1 (Conv2D)           (None, 16, 16, 64)        18496     
+                                                                 
+ batch_normalization_1 (Bat  (None, 16, 16, 64)        256       
+ chNormalization)                                                
+                                                                 
+ activation_1 (Activation)   (None, 16, 16, 64)        0         
+                                                                 
+ max_pooling2d_1 (MaxPoolin  (None, 8, 8, 64)          0         
+ g2D)                                                            
+                                                                 
+ conv2d_2 (Conv2D)           (None, 8, 8, 128)         73856     
+                                                                 
+ batch_normalization_2 (Bat  (None, 8, 8, 128)         512       
+ chNormalization)                                                
+                                                                 
+ activation_2 (Activation)   (None, 8, 8, 128)         0         
+                                                                 
+ max_pooling2d_2 (MaxPoolin  (None, 4, 4, 128)         0         
+ g2D)                                                            
+                                                                 
+ flatten (Flatten)           (None, 2048)              0         
+                                                                 
+ dense (Dense)               (None, 256)               524544    
+                                                                 
+ dropout (Dropout)           (None, 256)               0         
+                                                                 
+ dense_1 (Dense)             (None, 15)                3855      
+                                                                 
+=================================================================
+Total params: 621967 (2.37 MB)
+Trainable params: 621519 (2.37 MB)
+Non-trainable params: 448 (1.75 KB)
+_________________________________________________________________
